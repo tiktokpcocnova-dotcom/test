@@ -8,17 +8,21 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <!-- Основной блок калькулятора -->
     <main class="calculator" aria-label="Калькулятор">
+      <!-- Заголовок и индикатор состояния -->
       <header class="calculator__header">
         <span class="calculator__label">КАЛЬКУЛЯТОР</span>
         <span class="calculator__status" aria-hidden="true"><span></span> ГОТОВ</span>
       </header>
 
+      <!-- Экран: выражение и текущее значение -->
       <section class="display" aria-live="polite" aria-atomic="true">
         <div class="display__expression" id="expression"></div>
         <output class="display__value" id="display">0</output>
       </section>
 
+      <!-- Кнопки: очистка и другие действия, цифры, операции и равно -->
       <section class="keys" aria-label="Кнопки калькулятора">
         <button class="key key--utility" data-action="clear">AC</button>
         <button class="key key--utility" data-action="sign" aria-label="Сменить знак">+/−</button>
@@ -45,9 +49,9 @@
         <button class="key" data-action="decimal">.</button>
         <button class="key key--equals" data-action="equals" aria-label="Равно">=</button>
       </section>
+      <!-- Подсказка по управлению -->
       <footer class="calculator__footer">Подсказка: можно вводить с клавиатуры</footer>
     </main>
     <script src="script.js"></script>
   </body>
 </html>
-
