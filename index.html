@@ -1,1 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111318" />
+    <title>Калькулятор</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-label="Калькулятор">
+      <header class="calculator__header">
+        <span class="calculator__label">КАЛЬКУЛЯТОР</span>
+        <span class="calculator__status" aria-hidden="true"><span></span> ГОТОВ</span>
+      </header>
+
+      <section class="display" aria-live="polite" aria-atomic="true">
+        <div class="display__expression" id="expression"></div>
+        <output class="display__value" id="display">0</output>
+      </section>
+
+      <section class="keys" aria-label="Кнопки калькулятора">
+        <button class="key key--utility" data-action="clear">AC</button>
+        <button class="key key--utility" data-action="sign" aria-label="Сменить знак">+/−</button>
+        <button class="key key--utility" data-action="percent">%</button>
+        <button class="key key--operator" data-operator="÷" aria-label="Деление">÷</button>
+
+        <button class="key" data-digit="7">7</button>
+        <button class="key" data-digit="8">8</button>
+        <button class="key" data-digit="9">9</button>
+        <button class="key key--operator" data-operator="×" aria-label="Умножение">×</button>
+
+        <button class="key" data-digit="4">4</button>
+        <button class="key" data-digit="5">5</button>
+        <button class="key" data-digit="6">6</button>
+        <button class="key key--operator" data-operator="−" aria-label="Вычитание">−</button>
+
+        <button class="key" data-digit="1">1</button>
+        <button class="key" data-digit="2">2</button>
+        <button class="key" data-digit="3">3</button>
+        <button class="key key--operator" data-operator="+" aria-label="Сложение">+</button>
+
+        <button class="key key--utility" data-action="delete" aria-label="Удалить последний символ">⌫</button>
+        <button class="key" data-digit="0">0</button>
+        <button class="key" data-action="decimal">.</button>
+        <button class="key key--equals" data-action="equals" aria-label="Равно">=</button>
+      </section>
+      <footer class="calculator__footer">Подсказка: можно вводить с клавиатуры</footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
 
